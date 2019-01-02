@@ -21,3 +21,5 @@ fi
 ```
 
 3. `chmod +x bspwm_chromatic_rules`
+
+Note: ideally window name and class has to be set before window is mapped (`nux-git/NuxGraphics/GraphicsDisplayX11.cpp`).
