@@ -1,0 +1,1 @@
+https://github.com/alekseyt/void-packages-private/tree/master/misc
