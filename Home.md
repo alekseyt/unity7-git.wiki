@@ -1,6 +1,7 @@
 ## Docs
 
 * Unity 7 Wiki: https://wiki.ubuntu.com/Unity/
+* Unity architecture [PDF]: https://wiki.ubuntu.com/Unity?action=AttachFile&do=get&target=Unity_Architecture.pdf
 * Extended Window Manager Hints: https://standards.freedesktop.org/wm-spec/wm-spec-latest.html
 * The Xlib Programming Manual: https://tronche.com/gui/x/xlib/
 * XShape: https://www.x.org/releases/X11R7.7/doc/libXext/shapelib.txt
